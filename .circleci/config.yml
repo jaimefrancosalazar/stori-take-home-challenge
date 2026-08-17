@@ -2,7 +2,7 @@ version: 2.1
 
 orbs:
   aws-ecr: circleci/aws-ecr@9.3.3
-  aws-ecs: circleci/aws-ecs@4.0.0
+  aws-ecs: circleci/aws-ecs@4.2
   aws-cli: circleci/aws-cli@5.4.1
 
 jobs:
